@@ -43,10 +43,10 @@ AWS Security Basics | Azure IAM Fundamentals
 ### [CCT-Lab-Reports](https://github.com/Shivam-kumar-jha/CCT-Lab-Reports)
 EC-Council C|CT hands-on labs with 50+ documented vulnerabilities using NIST framework
 
-### [VAPT-Portfolio](https://github.com/Shivam-kumar-jha/VAPT-Portfolio) *(Coming Soon)*
+### [VAPT-Portfolio](https://github.com/Shivam-kumar-jha/VAPT-Portfolio)
 Real-world penetration testing case studies with findings & remediation strategies
 
-### [Security-Automation-Scripts](https://github.com/Shivam-kumar-jha/Security-Automation-Scripts) *(Coming Soon)*
+### [Security-Automation-Scripts](https://github.com/Shivam-kumar-jha/Security-Automation-Scripts)
 Python/Bash tools for vulnerability scanning, SIEM log analysis & incident response automation
 
 ---
