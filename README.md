@@ -1,75 +1,91 @@
-# 👋 Shivam Kumar Jha
+# Shivam Kumar — Cybersecurity | VAPT | Offensive Security
 
-**3rd Year B.Tech CSE | Cybersecurity Specialist**
+👋 Hi, I’m **Shivam Kumar**, a **B.Tech CSE (Cybersecurity)** student (Class of 2027) with a strong
+focus on **Vulnerability Assessment & Penetration Testing (VAPT)**, **Active Directory exploitation**,
+and **offensive security operations**.
 
----
-
-## 🏆 Certifications
-- **C|EH** - EC-Council Certified Ethical Hacker
-- **C|CT** - EC-Council Certified Cybersecurity Technician  
-- **C|SA** - EC-Council Certified Security Analyst
-- **C|ND** - EC-Council Certified Network Defender
-- **C|TIA** - EC-Council Certified Associate
-- **IIT Guwahati** - Cybersecurity Micro Credit Program
+I work on **realistic attack simulations**, **documented exploit chains**, and
+**risk-aligned security reporting** mapped to industry frameworks.
 
 ---
 
-## 🛡️ Technical Skills
-
-**Security Tools:**  
-Burp Suite | Nessus | Metasploit | Wireshark | Kali Linux | SIEM Tools
-
-**Languages:**  
-Python | SQL | Bash | Assembly
-
-**Frameworks:**  
-NIST Cybersecurity Framework | CIS Controls | OWASP Top 10
-
-**Cloud:**  
-AWS Security Basics | Azure IAM Fundamentals
+## 🎯 Current Focus
+- Penetration Testing & Red Team Operations
+- Active Directory Attacks & Lateral Movement
+- Vulnerability Research & Exploit Validation
+- Security Automation & Tooling
+- MITRE ATT&CK–aligned attack & detection mapping
 
 ---
 
-## 🎯 Focus Areas
-- **Penetration Testing (VAPT)** - Vulnerability Assessment & Penetration Testing
-- **SOC Operations** - Security Operations Center monitoring & incident response
-- **Threat Analysis** - Log analysis, pattern recognition, threat detection
-- **Compliance** - NIST framework implementation, risk management
+## 🧠 Core Skills
+- **Penetration Testing:** Network, Windows, Linux, AD environments
+- **Offensive Techniques:** Exploitation, privilege escalation, post-exploitation
+- **Frameworks:** MITRE ATT&CK, OWASP Top 10, NIST CSF, CIS Controls
+- **Tools:** Metasploit, Burp Suite, Nmap, Wireshark, Kali Linux, Shodan
+- **Automation:** Python, Bash, security workflow scripting
 
 ---
 
-## 📚 Featured Projects
+## 🧪 Featured Projects
 
-### [CCT-Lab-Reports](https://github.com/Shivam-kumar-jha/CCT-Lab-Reports)
-EC-Council C|CT hands-on labs with 50+ documented vulnerabilities using NIST framework
+### 🔴 Active Directory Exploitation Lab (Ongoing)
+📌 Repo: https://github.com/Shivam-kumar-jha/ad-exploitation-lab
 
-### [VAPT-Portfolio](https://github.com/Shivam-kumar-jha/VAPT-Portfolio)
-Real-world penetration testing case studies with findings & remediation strategies
-
-### [Security-Automation-Scripts](https://github.com/Shivam-kumar-jha/Security-Automation-Scripts)
-Python/Bash tools for vulnerability scanning, SIEM log analysis & incident response automation
-
----
-
-## 🔗 Connect With Me
-
-📧 **Email:** becomeshivamjha@gmail.com OR informshivam002@gmail.com  
-💼 **LinkedIn:** https://www.linkedin.com/in/shivam-kumar-4a231728a/   
-🎓 **LeetCode:** [leetcode.com](https://leetcode.com) (https://leetcode.com/u/Shivam_k_j/)
+- Threat-led AD penetration testing lab
+- Techniques: Kerberoasting, privilege escalation, lateral movement
+- Post-exploitation & credential harvesting
+- Purple-team perspective with detection considerations
+- MITRE ATT&CK mapping for each attack phase
 
 ---
 
-## 🚀 Currently Seeking
+### 🔴 VAPT Portfolio (Completed)
+📌 Repo: https://github.com/Shivam-kumar-jha/VAPT-Portfolio
 
-**Winter 2025 Internship** | Tier-1 Tech/Consulting Companies  
-Focus: Penetration Testing | SOC Operations | Security Analysis
-
----
-
-## 📊 GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Shivam-kumar-jha&show_icons=true&theme=dark&hide_border=true)
+- 20+ vulnerability assessments with detailed documentation
+- MS17-010 (EternalBlue) exploitation — CVSS 9.3
+- Full attack lifecycle:
+  Recon → Scanning → Enumeration → Exploitation → Post-Exploitation
+- Risk-based reporting aligned with NIST CSF & CIS Controls
 
 ---
 
-*Last Updated: December 2025*
+### 🔴 Security Automation Scripts (Ongoing)
+📌 Repo: https://github.com/Shivam-kumar-jha/Security-Automation-Scripts
+
+- Python & Bash automation for VAPT workflows
+- Custom scripts for enumeration and exploitation assistance
+- Focus on repeatability and operational efficiency
+
+---
+
+### 🔵 C|CT Lab Reports
+📌 Repo: https://github.com/Shivam-kumar-jha/CCT-Lab-Reports
+
+- EC-Council C|CT hands-on labs
+- Defensive security, network analysis, incident response
+- Well-documented lab reports with tooling explanations
+
+---
+
+## 🎓 Education & Certifications
+- **B.Tech CSE (Cybersecurity)** — GD Goenka University  
+  CGPA: **9.25 / 10**
+- **EC-Council Certified Cybersecurity Technician (C|CT)** — Completed
+- **Certified Ethical Hacker (C|EH)** — Target: Dec 2025
+- **IIT Guwahati Cybersecurity Micro-Credit Program**
+- Planned: C|SA, E|CIH
+
+---
+
+## 🎯 Career Objective
+I aim to secure **high-impact cybersecurity internships** (VAPT / Red Team / Offensive Security)
+and progress toward **top-tier security engineering roles** at global technology companies.
+
+---
+
+📫 **Contact**
+- Email: becomeshivamjha@gmail.com
+- LinkedIn: https://www.linkedin.com/in/shivam-kumar-4a231728a/
+- GitHub: https://github.com/Shivam-kumar-jha
