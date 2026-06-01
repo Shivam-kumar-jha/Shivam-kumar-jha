@@ -1,91 +1,138 @@
-# Shivam Kumar — Cybersecurity | VAPT | Offensive Security
+<div align="center">
 
-👋 Hi, I’m **Shivam Kumar**, a **B.Tech CSE (Cybersecurity)** student (Class of 2027) with a strong
-focus on **Vulnerability Assessment & Penetration Testing (VAPT)**, **Active Directory exploitation**,
-and **offensive security operations**.
+# Shivam Kumar
+### Cybersecurity · Purple Team · Research
 
-I work on **realistic attack simulations**, **documented exploit chains**, and
-**risk-aligned security reporting** mapped to industry frameworks.
-
----
-
-## 🎯 Current Focus
-- Penetration Testing & Red Team Operations
-- Active Directory Attacks & Lateral Movement
-- Vulnerability Research & Exploit Validation
-- Security Automation & Tooling
-- MITRE ATT&CK–aligned attack & detection mapping
+**B.Tech CSE (Cybersecurity) · GD Goenka University · CGPA 9.25 / 10**
+**Research Intern · Computer Services Centre, IIT Delhi · June 2026**
 
 ---
 
-## 🧠 Core Skills
-- **Penetration Testing:** Network, Windows, Linux, AD environments
-- **Offensive Techniques:** Exploitation, privilege escalation, post-exploitation
-- **Frameworks:** MITRE ATT&CK, OWASP Top 10, NIST CSF, CIS Controls
-- **Tools:** Metasploit, Burp Suite, Nmap, Wireshark, Kali Linux, Shodan
-- **Automation:** Python, Bash, security workflow scripting
+## What I Do
+
+I bridge **offensive security** (exploitation, VAPT) with **blue team** (detection, response, automation).
+Most security practitioners focus on one side. I document both — every attack I run has a paired detection rule.
+
+**Current focus:** Network-layer anomaly detection and SDN-based flow analysis at IIT Delhi CSC.
 
 ---
 
-## 🧪 Featured Projects
+## Featured Projects
 
-### 🔴 Active Directory Exploitation Lab (Ongoing)
-📌 Repo: https://github.com/Shivam-kumar-jha/ad-exploitation-lab
-
-- Threat-led AD penetration testing lab
-- Techniques: Kerberoasting, privilege escalation, lateral movement
-- Post-exploitation & credential harvesting
-- Purple-team perspective with detection considerations
-- MITRE ATT&CK mapping for each attack phase
+| # | Repo | What it demonstrates |
+|---|------|----------------------|
+| 1 | [**VAPT-Portfolio**](https://github.com/Shivam-kumar-jha/VAPT-Portfolio) | 20+ assessments · MS17-010, AD attacks · CVSS-aligned risk reporting |
+| 2 | [**ad-exploitation-lab**](https://github.com/Shivam-kumar-jha/ad-exploitation-lab) | 5 AD attack chains · MITRE ATT&CK mapping · paired Sigma detection rules · PCAP evidence |
+| 3 | [**security-automation-scripts**](https://github.com/Shivam-kumar-jha/security-automation-scripts) | Nessus XML parser · SIEM threat detector · IR playbook trigger |
+| 4 | [**sdn-network-lab**](https://github.com/Shivam-kumar-jha/sdn-network-lab) | Mininet mesh topology · Ryu L2 learning switch · OpenFlow 1.3 |
 
 ---
 
-### 🔴 VAPT Portfolio (Completed)
-📌 Repo: https://github.com/Shivam-kumar-jha/VAPT-Portfolio
+## Project Deep-Dives
 
-- 20+ vulnerability assessments with detailed documentation
+### 🟣 Active Directory Exploitation Lab
+**Repo:** [ad-exploitation-lab](https://github.com/Shivam-kumar-jha/ad-exploitation-lab)
+
+End-to-end purple team lab — 5 fully documented attack chains, each paired with a Sigma detection rule and PCAP evidence:
+
+| Attack | T-Code | Detection |
+|--------|--------|-----------|
+| Kerberoasting | T1558.003 | Event 4769 correlation |
+| Pass-the-Hash | T1550.002 | Hash reuse pattern |
+| DCSync | T1033 | Replication RPC from non-DC |
+| Lateral Movement (SMB) | T1021.002 | Admin$ + cmd.exe via svchost |
+| Credential Spray | T1110.003 | >5 × Event 4625 in 5 min |
+
+> *"I built this lab to prove that good offensive work includes the detection layer. Most people only document the attack."*
+
+---
+
+### 🔴 VAPT Portfolio
+**Repo:** [VAPT-Portfolio](https://github.com/Shivam-kumar-jha/VAPT-Portfolio)
+
+20+ vulnerability assessments with professional documentation:
 - MS17-010 (EternalBlue) exploitation — CVSS 9.3
-- Full attack lifecycle:
-  Recon → Scanning → Enumeration → Exploitation → Post-Exploitation
-- Risk-based reporting aligned with NIST CSF & CIS Controls
+- Full attack lifecycle: Recon → Scanning → Enumeration → Exploitation → Post-Exploitation
+- Risk-based reporting aligned with NIST CSF and CIS Controls
 
 ---
 
-### 🔴 Security Automation Scripts (Ongoing)
-📌 Repo: https://github.com/Shivam-kumar-jha/Security-Automation-Scripts
+### 🔧 Security Automation Scripts
+**Repo:** [security-automation-scripts](https://github.com/Shivam-kumar-jha/security-automation-scripts)
 
-- Python & Bash automation for VAPT workflows
-- Custom scripts for enumeration and exploitation assistance
-- Focus on repeatability and operational efficiency
+Three production-ready Python/Bash scripts for SOC automation:
+- **nessus_parser.py** — parses `.nessus` XML → severity-sorted CSV with CVSS v3.1 scores
+- **siem_analyzer.py** — detects brute force, privilege escalation, lateral movement from Windows Event logs
+- **ir_trigger.sh** — fires structured IR playbooks from SIEM alert payloads
+
+---
+
+### 🌐 SDN Network Lab
+**Repo:** [sdn-network-lab](https://github.com/Shivam-kumar-jha/sdn-network-lab)
+
+Hands-on SDN lab built to understand network-layer security research:
+- Mininet 3-switch mesh topology with Open vSwitch
+- Ryu controller implementing MAC learning and OpenFlow 1.3 flow rules
+- Foundation for flow-based anomaly detection research
 
 ---
 
 ### 🔵 C|CT Lab Reports
-📌 Repo: https://github.com/Shivam-kumar-jha/CCT-Lab-Reports
+**Repo:** [CCT-Lab-Reports](https://github.com/Shivam-kumar-jha/CCT-Lab-Reports)
 
-- EC-Council C|CT hands-on labs
-- Defensive security, network analysis, incident response
-- Well-documented lab reports with tooling explanations
+EC-Council C|CT hands-on lab documentation — network analysis, defensive security, incident response.
 
 ---
 
-## 🎓 Education & Certifications
-- **B.Tech CSE (Cybersecurity)** — GD Goenka University  
-  CGPA: **9.25 / 10**
-- **EC-Council Certified Cybersecurity Technician (C|CT)** — Completed
-- **Certified Ethical Hacker (C|EH)** — Target: Dec 2025
-- **IIT Guwahati Cybersecurity Micro-Credit Program**
-- Planned: C|SA, E|CIH
+## Core Skills
+
+| Offensive | Defensive | Research |
+|-----------|-----------|----------|
+| AD attacks (Kerberoasting, PTH, DCSync) | Sigma rules · Splunk SPL | Network flow analysis |
+| Privilege escalation · lateral movement | Threat hunting · IR automation | Mininet · Ryu · SDN |
+| VAPT methodology · CVSS scoring | SIEM analysis (Splunk / ELK) | Python · Bash |
+| MITRE ATT&CK mapping | Detection engineering | Wireshark · Impacket |
+
+**Frameworks:** MITRE ATT&CK · OWASP Top 10 · NIST CSF · CIS Controls
 
 ---
 
-## 🎯 Career Objective
-I aim to secure **high-impact cybersecurity internships** (VAPT / Red Team / Offensive Security)
-and progress toward **top-tier security engineering roles** at global technology companies.
+## Education & Certifications
+
+**B.Tech CSE — Cybersecurity Specialisation**
+GD Goenka University · Class of 2027 · **CGPA 9.25 / 10**
+
+| Certification | Status |
+|---------------|--------|
+| EC-Council C\|CT (Certified Cybersecurity Technician) | ✅ Completed |
+| IIT Guwahati Cybersecurity Micro-Credit Programme | ✅ Completed |
+| EC-Council C\|EH (Certified Ethical Hacker) | 🎯 Target Dec 2026 |
 
 ---
 
-📫 **Contact**
-- Email: becomeshivamjha@gmail.com
-- LinkedIn: https://www.linkedin.com/in/shivam-kumar-4a231728a/
-- GitHub: https://github.com/Shivam-kumar-jha
+## Currently
+
+-  **Interning** at Computer Services Centre, IIT Delhi — network security research
+-  **Studying** flow-based anomaly detection, SDN architecture, academic IDS literature
+-  **Building** toward a research publication pipeline
+
+---
+
+## What Makes Me Different
+
+> Most pentesters focus on finding vulnerabilities.
+> I focus on **defensibility** — can this attack be detected? What does the event log look like?
+> What is the Sigma rule? What's the IR playbook?
+> That perspective is what makes a security engineer, not just a pentester.
+
+---
+
+<div align="center">
+
+📧 [becomeshivamjha@gmail.com](mailto:becomeshivamjha@gmail.com) &nbsp;·&nbsp;
+🔗 [LinkedIn](https://linkedin.com/in/shivam-kumar-4a231728a) &nbsp;·&nbsp;
+🧑‍💻 [GitHub](https://github.com/Shivam-kumar-jha)
+
+*Building toward an elite-tier security career. Always learning. Always shipping.*
+
+</div>
