@@ -1,8 +1,8 @@
 # Shivam Kumar
 
-B.Tech Computer Science and Engineering, GD Goenka University, graduating 2027. CGPA 9.25/10.
+B.Tech Computer Science and Engineering (CSE Core), GD Goenka University, graduating 2027. CGPA 9.25/10.
 
-I write detections for attacks and test them on real attack logs. Open to security analyst and detection engineering roles.
+I build security tools and test them on real data. Open to application security, vulnerability management, detection engineering and security analyst roles.
 
 ## Projects
 
@@ -18,8 +18,8 @@ The attack recordings are public data from [Security-Datasets](https://github.co
 
 ## Experience
 
-- **Intern, Computer Services Centre, IIT Delhi**, June to July 2026. Authorised security testing of web applications, with written fixes.
-- **Cybersecurity Intern, Skilligence EdTech**, June to July 2025. MS17-010 assessment in a lab.
+- **Web Application Penetration Testing Intern, Computer Services Centre, IIT Delhi**, June to July 2026. Authorised security testing of the institute's web applications, with written fixes.
+- **Cybersecurity Intern (Ethical Hacking and Penetration Testing), Skilligence EdTech**, June to July 2025. MS17-010 assessment in a lab.
 
 ## Certification and competition
 
