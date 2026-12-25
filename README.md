@@ -8,6 +8,8 @@ I build security tools and test them on real data. Open to application security,
 
 | Project | What it does | Tested result |
 | --- | --- | --- |
+| [unguarded](https://github.com/Shivam-kumar-jha/unguarded) | Deletes each access check in a web application and runs its tests, to see whether any of them notices | 228 answers on five open-source projects, each confirmed by really deleting the check |
+| [stillopen](https://github.com/Shivam-kumar-jha/stillopen) | After an AWS key leaks, finds every way in that the attacker still has, from CloudTrail logs | Agrees with an AWS emulator in 150 random incidents, and with 35 of 35 recorded attacks |
 | [Security Automation Scripts](https://github.com/Shivam-kumar-jha/security-automation-scripts) | Finds attacks in Windows logs, then prints response steps | Caught 8 recorded attacks, missed 2. No alert on an unrelated attack in 114 recordings |
 | [Network IDS](https://github.com/Shivam-kumar-jha/Network-IDS) | 15 Suricata rules, 5 of them for industrial networks | Every rule fires on its attack. No alerts on 9 harmless cases. 6 of 8 evasion attempts still get through |
 | [AD Attack Detection](https://github.com/Shivam-kumar-jha/ad-exploitation-lab) | 5 Sigma rules, converted for Splunk | Each rule tested against every recording |
